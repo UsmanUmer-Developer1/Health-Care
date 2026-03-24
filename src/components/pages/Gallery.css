@@ -1,0 +1,77 @@
+/* ==== Hero Section ==== */
+.gallery-hero {
+  position: relative;
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+    background: linear-gradient(135deg, #760000 0%, #3f0000 70%);
+  align-items: center;
+}
+
+.gallery-hero .overlay {
+  padding: 60px 90px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.gallery-hero h1 {
+  color: #fff;
+  font-size: 9rem;
+  margin-bottom: 10px;
+  font-weight: 800;
+  font-family: cursive;
+}
+
+.gallery-hero p {
+  color: #d9e7f5;
+  font-size: 1.5rem;
+}
+
+/* ==== Masonry Grid ==== */
+.gallery-grid {
+  padding: 80px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  grid-auto-rows: 250px;
+  gap: 15px;
+  background-color: #f7f9fc;
+}
+
+.gallery-item {
+  overflow: hidden;
+  border-radius: 12px;
+  position: relative;
+  transition: transform 0.4s ease;
+}
+
+.gallery-item.large {
+  grid-row: span 2;
+  grid-column: span 2;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.08);
+}
+
+.gallery-item:hover {
+  transform: translateY(-5px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .gallery-hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .gallery-grid {
+    padding: 30px;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  }
+}

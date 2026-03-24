@@ -1,0 +1,134 @@
+/* ==== Hero Section ==== */
+.gallery-hero {
+  position: relative;
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+    background: linear-gradient(135deg, #760000 0%, #3f0000 70%);
+  align-items: center;
+}
+
+.gallery-hero .overlay {
+  padding: 60px 90px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.gallery-hero h1 {
+  color: #fff;
+  font-size: 7.5rem;
+  margin-bottom: 10px;
+  font-weight: 800;
+  font-family: cursive;
+}
+
+.gallery-hero p {
+  color: #d9e7f5;
+  font-size: 1.5rem;
+}
+
+
+
+
+
+
+
+
+.contact-section {
+  min-height: 100vh;
+  padding: 40px 20px;
+  box-sizing: border-box;
+  display: flex;
+  margin-left: 3rem;
+}
+            
+.contact-container {
+  max-width: 600px;
+  width: 100%;
+  background: #fff;
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 55px rgba(0, 0, 0, 0.15);
+}
+
+.contact-title {
+  font-size: 2rem;
+  color: #222;
+  text-align: center;
+  margin-bottom: 10px;
+  font-family: cursive;
+}
+
+.contact-subtitle {
+  color: #555;
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 0.95rem;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.contact-form .form-group {
+  margin-bottom: 20px;
+}
+
+.contact-form label {
+  display: block;
+  color: #333;
+  font-weight: 600;
+  margin-bottom: 8px;
+  font-family: cursive;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 90%;
+  padding: 12px 8px;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #007bff;
+}
+
+.btn-submit {
+  width: 50%;
+  padding: 14px;
+  background: linear-gradient(90deg, #007bff, #00bcd4);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn-submit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(0, 123, 255, 0.4);
+}
+
+/* 📱 Responsive Design */
+@media (max-width: 768px) {
+  .contact-container {
+    padding: 30px 20px;
+  }
+
+  .contact-title {
+    font-size: 1.6rem;
+  }
+}
+
+
+
+.image {
+  display: flex;
+  width: 30rem;
+  height: 30rem;
+  margin-left: 12rem;
+  margin-top: 10rem;
+}
